@@ -1,0 +1,7 @@
+Aplikasi Randumart Scan
+https://warehouse-receipt-sc-u17q.bolt.host
+
+Akun admin berhasil dibuat dan profilenya sudah otomatis ter-set dengan role admin. Berikut kredensialnya:
+
+Email: admin3@randumart.com
+Password: AdminRandumart2026!

@@ -1,0 +1,13 @@
+{
+  "name": "Randumart Scan",
+  "short_name": "Randumart",
+  "description": "Aplikasi scan resi pengiriman gudang Randumart",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
